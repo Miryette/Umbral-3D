@@ -1,8 +1,10 @@
 :root {
   --degradado: linear-gradient(135deg, #36b7f8 0%, #d83a79 100%);
+  --degradado-2: linear-gradient(110deg, #F3FBFF 0%, #FCFEFF 50%,#FFF6F9 100%);
   --negro: #111111;
   --blanco: #ffffff;
   --rosa: #f52a83;
+  --lila: #8f72b1;
   --azul: #36b7f8;
   --gris-texto: #5b6270;
   --gris-borde: #dde2ea;
@@ -102,6 +104,11 @@ a {
   text-decoration: none;
 }
 
+.required {
+  color: var(--rosa);
+}
+
+/*Header*/
 .top-bar {
   background: var(--negro);
   color: var(--blanco);
@@ -148,7 +155,7 @@ a {
 }
 
 .top-bar a:hover {
-  color: #d4b26a;
+  color: var(--azul);
 }
 
 .top-bar__right {
@@ -194,6 +201,10 @@ a {
 
 .top-bar__languages a:hover .flag {
   transform: scale(1.08);
+}
+
+header {
+  border-bottom: 2px solid var(--negro);
 }
 
 .main-header {
@@ -357,6 +368,7 @@ a {
   bottom: 4px;
 }
 
+/*Inicio page*/
 .hero {
   max-width: 1440px;
   min-height: 560px;
@@ -414,7 +426,7 @@ a {
 }
 
 .hero__characteristic-3 i {
-  background: var(--negro);
+  background: var(--lila);
   width: 46px;
 }
 
@@ -549,6 +561,28 @@ a {
   font-family: var(--font-principal);
 }
 
+/*Services page*/
+.page-intro {
+  background: var(--degradado-2);
+}
+
+.page-intro__inner {
+  max-width: 1440px;
+  min-height: 280px;
+  margin: 0 auto;
+  padding: var(--espacio-9) var(--espacio-2);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 160px;
+  align-items: center;
+  gap: var(--espacio-7);
+}
+
+.page-intro p {
+  font-size: var(--texto-grande);
+  margin-top: var(--espacio-3);
+}
+
+/*Footer*/
 .site-footer {
   color: var(--blanco);
   background: var(--negro);
