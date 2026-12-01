@@ -21,7 +21,7 @@
   --texto-grande: 17px;
   --texto: 15px;
   --texto-pequeno: 13px;
-  --espacio-2: 8px;
+  --espacio-2: 12px;
   --espacio-3: 12px;
   --espacio-4: 16px;
   --espacio-5: 20px;
@@ -859,16 +859,4 @@ header {
   margin: 0 auto;
   padding: var(--espacio-3) var(--espacio-2);
   border-top: 1px solid rgba(255, 255, 255, 0.16);
-}
-
-/* Márgenes laterales ligeramente mayores */
-.top-bar__inner,
-.main-header,
-.hero,
-.how-it-works__inner,
-.page-intro__inner,
-.container-service__inner,
-.site-footer__inner,
-.site-footer__bottom {
-  padding-inline: 12px;
 }
