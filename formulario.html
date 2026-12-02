@@ -78,12 +78,176 @@
         <section class="page-intro">
             <div class="page-intro__inner">
                 <div class="page-intro__content">
-                    <h2 id="page-title">Cuentanos tu idea</h2>
+                    <h2 id="page-title">Cuéntanos tu idea</h2>
                     <p>Rellena el formulario y te enviaremos un presupuesto en menos de 48 horas. Los campos marcados con <span class="required">*</span> son obligatorios.</p>
                 </div>
                 <div class="page-intro__image">
                     <img src="img/logo sin texto.png" alt="Umbral 3D" class="intro-image">
                 </div>
+            </div>
+        </section>
+
+        <section class="request-section" aria-labelledby="request-title">
+            <div class="request-section__inner">
+                <form class="request-form">
+                    <section class="request-form__section" aria-labelledby="request-title">
+                        <h2 class="request-form__heading" id="request-title">
+                            <span class="request-form__step" aria-hidden="true">1</span>
+                            Tus datos
+                        </h2>
+
+                        <div class="request-form__field">
+                            <label for="request-name">Nombre y apellidos <span class="required">*</span></label>
+                            <input id="request-name" name="nombre" type="text" autocomplete="name" placeholder="Ej: Laura García" required>
+                        </div>
+
+                        <div class="request-form__contact-fields">
+                            <div class="request-form__field">
+                                <label for="request-email">Correo electrónico <span class="required">*</span></label>
+                                <input id="request-email" name="correo" type="email" autocomplete="email" placeholder="tucorreo@ejemplo.com" required>
+                            </div>
+                            <div class="request-form__field">
+                                <label for="request-phone">Teléfono</label>
+                                <input id="request-phone" name="telefono" type="tel" autocomplete="tel" placeholder="600 123 456">
+                            </div>
+                        </div>
+                    </section>
+
+                    <section class="request-form__section request-form__section--project" aria-labelledby="project-title">
+                        <h2 class="request-form__heading" id="project-title">
+                            <span class="request-form__step" aria-hidden="true">2</span>
+                            Tu diseño
+                        </h2>
+
+                        <fieldset class="request-form__choices">
+                            <legend>¿Qué quieres que hagamos?</legend>
+                            <div class="request-form__choice-grid">
+                                <label class="request-form__choice">
+                                    <input type="radio" name="servicio" value="solo-diseno">
+                                    <span class="request-form__radio" aria-hidden="true"></span>
+                                    <span class="request-form__choice-icon request-form__choice-icon--gradient">
+                                        <span class="material-symbols-outlined" aria-hidden="true">edit</span>
+                                    </span>
+                                    <span class="request-form__choice-copy">
+                                        <strong>Solo el diseño</strong>
+                                        <span>Diseñamos tu pieza a medida y te enviamos el archivo 3D</span>
+                                    </span>
+                                </label>
+
+                                <label class="request-form__choice request-form__choice--featured">
+                                    <input type="radio" name="servicio" value="diseno-e-impresion" checked>
+                                    <span class="request-form__radio" aria-hidden="true"></span>
+                                    <span class="request-form__choice-icon request-form__choice-icon--pink">
+                                        <span class="material-symbols-outlined" aria-hidden="true">lightbulb</span>
+                                    </span>
+                                    <span class="request-form__choice-copy">
+                                        <strong>Imprimir mi idea</strong>
+                                        <span>La diseñamos desde cero y la imprimimos</span>
+                                    </span>
+                                </label>
+
+                                <label class="request-form__choice">
+                                    <input type="radio" name="servicio" value="imprimir-archivo">
+                                    <span class="request-form__radio" aria-hidden="true"></span>
+                                    <span class="request-form__choice-icon request-form__choice-icon--blue">
+                                        <span class="material-symbols-outlined" aria-hidden="true">upload</span>
+                                    </span>
+                                    <span class="request-form__choice-copy">
+                                        <strong>Imprimir mi archivo 3D</strong>
+                                        <span>Ya tienes el diseño (STL, OBJ, 3MF)</span>
+                                    </span>
+                                </label>
+
+                                <label class="request-form__choice">
+                                    <input type="radio" name="servicio" value="diseno-tienda">
+                                    <span class="request-form__radio" aria-hidden="true"></span>
+                                    <span class="request-form__choice-icon request-form__choice-icon--dark">
+                                        <span class="material-symbols-outlined" aria-hidden="true">deployed_code</span>
+                                    </span>
+                                    <span class="request-form__choice-copy">
+                                        <strong>Imprimir un diseño vuestro</strong>
+                                        <span>Eliges un modelo de nuestra tienda y lo personalizamos</span>
+                                    </span>
+                                </label>
+                            </div>
+                        </fieldset>
+
+                        <p class="request-form__hint">¿No sabes cuál elegir? No pasa nada. Puedes seleccionar cualquiera o dejarnos que te asesoremos. Te ayudaremos a encontrar la mejor opción.</p>
+
+                        <div class="request-form__field request-form__field--idea">
+                            <label for="request-idea">Describe tu idea <span class="required">*</span></label>
+                            <textarea id="request-idea" name="idea" rows="4" placeholder="Cuéntanos qué necesitas, cómo te gustaría que fuera, sus medidas aproximadas, colores y para qué lo vas a utilizar. Cuantos más detalles nos des, mejor podremos valorar tu proyecto." required></textarea>
+                        </div>
+
+                        <div class="request-form__details">
+                            <div class="request-form__field">
+                                <label for="request-material">Material</label>
+                                <select id="request-material" name="material">
+                                    <option value="pla">PLA</option>
+                                    <option value="petg">PETG</option>
+                                    <option value="tpu">TPU</option>
+                                    <option value="resina">Resina</option>
+                                </select>
+                            </div>
+
+                            <div class="request-form__field">
+                                <label for="request-quantity">Cantidad</label>
+                                <input class="request-form__quantity" id="request-quantity" name="cantidad" type="number" min="1" value="1" required>
+                            </div>
+                        </div>
+
+                        <div class="request-form__field request-form__field--upload">
+                            <label for="request-file">Archivo o imagen de referencia</label>
+                            <label class="request-form__upload" for="request-file">
+                                <input id="request-file" name="archivo" type="file" accept=".stl,.obj,.3mf,.jpg,.jpeg,.png,.pdf" aria-describedby="request-file-help">
+                                <span class="material-symbols-outlined request-form__upload-icon" aria-hidden="true">upload</span>
+                                <span class="request-form__upload-copy">
+                                    <span><strong>Haz clic para seleccionar tu archivo</strong></span>
+                                    <small id="request-file-help">Formatos: STL, OBJ, 3MF, JPG, PNG o PDF</small>
+                                </span>
+                            </label>
+                        </div>
+
+                        <label class="request-form__privacy" for="request-privacy">
+                            <input id="request-privacy" name="privacidad" type="checkbox" required>
+                            <span>Acepto la política de privacidad <span class="required">*</span></span>
+                        </label>
+
+                        <button class="request-form__submit" type="button">Solicitar presupuesto <span aria-hidden="true">→</span></button>
+                        <p class="request-form__submit-note">Sin compromiso · Respuesta en menos de 48 h</p>
+                    </section>
+                </form>
+
+                <aside class="request-info" aria-label="Información sobre tu solicitud">
+                    <section class="request-info__card">
+                        <h4>¿Qué pasa después?</h4>
+                        <ol class="request-info__steps">
+                            <li><span>01</span> Revisamos tu solicitud.</li>
+                            <li><span>02</span> Te enviamos un presupuesto en menos de 48 h.</li>
+                            <li><span>03</span> Tú decides si lo aceptas o lo rechazas, sin compromiso.</li>
+                            <li><span>04</span> Si aceptas, ¡empezamos el proyecto!</li>
+                        </ol>
+                    </section>
+
+                    <section class="request-info__card">
+                        <h4>Tu presupuesto incluye</h4>
+                        <ul class="request-info__includes">
+                            <li>Presupuesto personalizado y detallado.</li>
+                            <li>Precio final antes de empezar.</li>
+                            <li>Plazo de entrega estimado.</li>
+                            <li>Detalles del diseño y la impresión, según el servicio.</li>
+                            <li>Decides si aceptas o rechazas la propuesta.</li>
+                        </ul>
+                    </section>
+
+                    <section class="request-info__contact">
+                        <h4>¿Prefieres hablar?</h4>
+                        <p>Llámanos, escríbenos por WhatsApp, envía un correo o ven a la tienda.</p>
+                        <a href="tel:+34931234567"><span aria-hidden="true">☎</span> 93 123 45 67</a>
+                        <a href="https://wa.me/34601234567"><i class="fa-brands fa-whatsapp" aria-hidden="true"></i> 601 23 45 67</a>
+                        <a href="mailto:pedidos@umbral3d.com"><span aria-hidden="true">✉</span> pedidos@umbral3d.com</a>
+                    </section>
+                </aside>
             </div>
         </section>
     </main>
