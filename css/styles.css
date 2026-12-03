@@ -1276,6 +1276,107 @@ header {
   background: var(--rosa);
   transform: translateY(-2px);
 }
+
+/* About page */
+.about-story {
+  background: var(--blanco);
+}
+
+.about-story__inner {
+  max-width: 1440px;
+  min-height: 440px;
+  margin: 0 auto;
+  padding: var(--espacio-9) var(--espacio-2);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  align-items: center;
+  gap: clamp(40px, 6vw, 72px);
+}
+
+.about-story h3 {
+  margin-bottom: var(--espacio-3);
+}
+.about-story__image {
+  width: 100%;
+  height: 360px;
+  background: #f4f6f8;
+  border: 1px dashed var(--gris-borde);
+  border-radius: var(--radio-campo);
+  overflow: hidden;
+}
+
+.about-story__image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.about-story__content {
+  max-width: 560px;
+}
+
+.about-story__content p + p {
+  margin-top: var(--espacio-3);
+}
+
+.about-team {
+  background: var(--gris-claro);
+}
+
+.about-team__inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: var(--espacio-7) var(--espacio-2) var(--espacio-9);
+  text-align: center;
+}
+
+.about-team h3 {
+  margin: 0 0 var(--espacio-7);
+}
+
+.about-team__grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: start;
+  gap: var(--espacio-7);
+}
+
+.about-team__member {
+  min-width: 0;
+}
+
+.about-team__photo {
+  aspect-ratio: 1;
+  max-width: 180px;
+  margin: 0 auto;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  color: #8fa3b8;
+  background: #f7f9fb;
+  border: 1px solid #edf1f5;
+  border-radius: 50%;
+  box-shadow: 0 10px 25px rgba(35, 43, 66, 0.06);
+}
+
+.about-team__photo i {
+  font-size: 28px;
+}
+
+.about-team__photo img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+}
+
+.about-team__member h4 {
+  margin-top: var(--espacio-3);
+  font-family: var(--font-principal);
+  font-size: 16px;
+}
+
 /*Footer*/
 .site-footer {
   color: var(--blanco);
