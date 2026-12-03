@@ -1446,18 +1446,99 @@ header {
   line-height: 1.55;
 }
 
-@media (max-width: 900px) {
-  .about-values__grid,
-  .about-team__grid {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-  }
+/*Careers page*/
+.careers {
+  background: var(--blanco);
 }
 
-@media (max-width: 560px) {
-  .about-values__grid,
-  .about-team__grid {
-    grid-template-columns: 1fr;
-  }
+.careers__inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 40px var(--espacio-2) var(--espacio-9);
+}
+
+.careers .eyebrow {
+  margin-bottom: var(--espacio-2);
+}
+
+.careers__inner > h3 {
+  margin-bottom: var(--espacio-6);
+}
+
+.careers__grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--espacio-4);
+}
+
+.careers__card {
+  min-height: 175px;
+  padding: var(--espacio-6);
+  background: var(--blanco);
+  border: 1px solid var(--gris-borde);
+  border-radius: var(--radio-campo);
+  box-shadow: 0 8px 20px rgba(35, 43, 66, 0.04);
+}
+
+.careers__icon {
+  width: 44px;
+  height: 44px;
+  margin-bottom: var(--espacio-4);
+  display: inline-grid;
+  place-items: center;
+  color: var(--blanco);
+  border-radius: 11px;
+}
+
+.careers__icon .material-symbols-outlined {
+  font-size: 24px;
+}
+
+.careers__icon--design {
+  background: #ed2e82;
+}
+
+.careers__icon--print {
+  background: #31b8ef;
+}
+
+.careers__icon--service {
+  background: #111111;
+}
+
+.careers__card h4 {
+  margin-bottom: var(--espacio-2);
+  font-family: var(--font-principal);
+  font-size: 17px;
+  line-height: 1.35;
+}
+
+.careers__card p {
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+.careers__cta {
+  margin-top: var(--espacio-4);
+  padding: var(--espacio-5) var(--espacio-6);
+  background: #f5f6f8;
+  border: 1px solid var(--gris-borde);
+  border-radius: var(--radio-campo);
+}
+
+.careers__cta h4 {
+  margin-bottom: var(--espacio-2);
+  font-family: var(--font-principal);
+  font-size: 18px;
+}
+
+.careers__cta p {
+  font-size: 13px;
+}
+
+.careers__cta a {
+  color: var(--rosa);
+  font-weight: 700;
 }
 
 /*Footer*/
