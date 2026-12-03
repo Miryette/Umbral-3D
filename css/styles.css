@@ -34,6 +34,7 @@
   --sombra-boton: 0 10px 25px rgba(245, 42, 131, 0.28);
   --sombra-elevada: 0 8px 20px rgba(0, 0, 0, 0.2);
   --transicion: 0.25s ease;
+  --espacio-lateral: clamp(24px, 4vw, 64px);
 }
 
 * {
@@ -1645,4 +1646,14 @@ header {
   margin: 0 auto;
   padding: var(--espacio-3) var(--espacio-2);
   border-top: 1px solid rgba(255, 255, 255, 0.16);
+}
+
+/* Márgenes laterales globales de los contenedores */
+.top-bar__inner,
+.main-header,
+.hero,
+main [class$="__inner"],
+.site-footer__inner,
+.site-footer__bottom {
+  padding-inline: var(--espacio-lateral);
 }
