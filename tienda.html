@@ -39,10 +39,10 @@
                     </nav>
 
                     <nav class="top-bar__languages" aria-label="Seleccionar idioma">
-                        <a href="#" aria-label="Español" title="Español"><img class="flag" src="img/espana.png" alt="Español"></a>
-                        <a href="#" aria-label="Catalán" title="Catalán"><img class="flag" src="img/bandera.png" alt="Catalán"></a>
-                        <a href="#" aria-label="English" title="English"><img class="flag" src="img/reino-unido.png" alt="English"></a>
-                        <a href="#" aria-label="Français" title="Français"><img class="flag" src="img/francia.png" alt="Français"></a>
+                        <a href="#" onclick="traducir('es'); return false;" aria-label="Español" title="Español"><img class="flag" src="img/espana.png" alt="Español"></a>
+                        <a href="#" onclick="traducir('ca'); return false;" aria-label="Catalán" title="Catalán"><img class="flag" src="img/bandera.png" alt="Catalán"></a>
+                        <a href="#" onclick="traducir('en'); return false;" aria-label="English" title="English"><img class="flag" src="img/reino-unido.png" alt="English"></a>
+                        <a href="#" onclick="traducir('fr'); return false;" aria-label="Français" title="Français"><img class="flag" src="img/francia.png" alt="Français"></a>
                     </nav>
                 </div>
             </div>
@@ -168,5 +168,26 @@
             <p>&copy; Umbral 3D. Todos los derechos reservados.</p>
         </div>
     </footer>
+    <div id="google_translate_element" class="google" aria-hidden="true"></div>
+    <script>
+        function googleTranslateElementInit() {
+            new google.translate.TranslateElement({
+                pageLanguage: 'es',
+                includedLanguages: 'es,ca,en,fr',
+                layout: google.translate.TranslateElement.InlineLayout.SIMPLE
+            }, 'google_translate_element');
+        }
+
+        function traducir(idioma) {
+            var selector = document.querySelector('.goog-te-combo');
+            if (selector) {
+                selector.value = idioma;
+                selector.dispatchEvent(new Event('change', { bubbles: true }));
+            }
+            document.cookie = 'googtrans=/es/' + idioma + '; path=/; SameSite=Lax';
+            window.location.reload();
+        }
+    </script>
+    <script src="https://translate.google.com/translate_a/element.js?cb=googleTranslateElementInit"></script>
 </body>
 </html>

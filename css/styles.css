@@ -180,7 +180,27 @@
 
 @media (max-width: 760px) {
   body .top-bar {
+    display: block;
+  }
+
+  body .top-bar__inner {
+    min-height: 0;
+    padding: 4px var(--espacio-4);
+  }
+
+  body .top-bar__contact,
+  body .top-bar__social {
     display: none;
+  }
+
+  body .top-bar__right {
+    width: 100%;
+    justify-content: center;
+  }
+
+  body .top-bar__languages {
+    padding-left: 0;
+    border-left: 0;
   }
 
   body .main-header {
@@ -627,6 +647,15 @@ a {
   height: 15px;
   object-fit: cover;
   border-radius: var(--radio-contador);
+}
+
+.google {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
 .top-bar__languages a:hover .flag {
