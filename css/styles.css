@@ -313,6 +313,24 @@
     gap: var(--espacio-5);
   }
 
+  body .sustainability-services__grid {
+    grid-template-columns: 1fr;
+  }
+
+  body .sustainability-commitments__inner {
+    padding-block: var(--espacio-7);
+    padding-inline: var(--espacio-lateral);
+  }
+
+  body .sustainability-transparency__inner {
+    padding: var(--espacio-7) var(--espacio-lateral);
+  }
+
+  body .sustainability-transparency__card {
+    min-height: 0;
+    padding: var(--espacio-4);
+  }
+
   body .purchase-thanks {
     min-height: calc(100vh - 120px);
   }
@@ -482,6 +500,21 @@
 
   body .purchase-thanks__card h1 {
     font-size: var(--h4);
+  }
+}
+
+@media (max-width: 460px) {
+  body .sustainability-services__inner {
+    padding-inline: var(--espacio-lateral);
+  }
+
+  body .sustainability-services__card {
+    min-height: 0;
+    padding: var(--espacio-4);
+  }
+
+  body .sustainability-services__outcomes {
+    grid-template-columns: 1fr;
   }
 }
 
@@ -2780,3 +2813,314 @@ body.auth-body:has(#register-tab:checked) .auth-visual__copy--register {
   min-width: 200px;
   margin: 0 auto;
 }
+
+
+.sustainability-services {
+  background: var(--blanco);
+}
+
+.sustainability-services__inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 40px var(--espacio-2) var(--espacio-9);
+}
+
+.sustainability-services .eyebrow {
+  margin-bottom: var(--espacio-2);
+}
+
+.sustainability-services__inner > h3 {
+  margin-bottom: var(--espacio-6);
+}
+
+.sustainability-services__grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+  gap: var(--espacio-4);
+}
+
+.sustainability-services__card {
+  min-height: 438px;
+  padding: var(--espacio-6);
+  display: flex;
+  flex-direction: column;
+  background: var(--blanco);
+  border: 1px solid var(--gris-borde);
+  border-radius: 18px;
+}
+
+.sustainability-services__card-header {
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-3);
+}
+
+.sustainability-services__icon {
+  width: 52px;
+  height: 52px;
+  flex: 0 0 52px;
+  display: inline-grid;
+  place-items: center;
+  color: var(--blanco);
+  border-radius: 15px;
+  font-size: 21px;
+}
+
+.sustainability-services__icon--repair {
+  background: #31b8ef;
+}
+
+.sustainability-services__icon--return {
+  background: #ed2e82;
+}
+
+.sustainability-services__card h4 {
+  font-family: var(--font-titulos);
+  font-size: 18px;
+  line-height: 1.35;
+}
+
+.sustainability-services__tag {
+  margin-top: 4px;
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.sustainability-services__tag--repair {
+  color: #1683b5;
+}
+
+.sustainability-services__tag--return {
+  color: #d82970;
+}
+
+.sustainability-services__description {
+  margin: var(--espacio-4) 0;
+  color: var(--gris-texto);
+  line-height: 1.55;
+}
+
+.sustainability-services__steps {
+  margin-bottom: var(--espacio-3);
+  padding: var(--espacio-4);
+  display: grid;
+  gap: var(--espacio-2);
+  list-style: none;
+  background: var(--degradado-3);
+  border-radius: 18px;
+}
+
+.sustainability-services__steps li {
+  min-height: 54px;
+  padding: var(--espacio-2) var(--espacio-3);
+  display: flex;
+  align-items: center;
+  gap: var(--espacio-2);
+  background: var(--blanco);
+  border-radius: var(--radio-campo);
+  font-size: var(--texto-pequeno);
+  font-weight: 700;
+}
+
+.sustainability-services__steps li span {
+  width: 24px;
+  height: 24px;
+  flex: 0 0 24px;
+  display: inline-grid;
+  place-items: center;
+  color: var(--blanco);
+  background: var(--azul);
+  border-radius: 50%;
+  font-size: 12px;
+}
+
+.sustainability-services__steps li:nth-child(2) span {
+  background: #8f72b1;
+}
+
+.sustainability-services__steps li:nth-child(3) span {
+  background: var(--rosa);
+}
+
+.sustainability-services__button {
+  align-self: flex-start;
+  margin-top: auto;
+}
+
+.sustainability-services__outcomes {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--espacio-2);
+}
+
+.sustainability-services__outcome {
+  min-height: 80px;
+  padding: var(--espacio-3);
+  background: var(--gris-claro);
+  border-radius: var(--radio-campo);
+}
+
+.sustainability-services__outcome h4 {
+  margin-bottom: 4px;
+  font-family: var(--font-principal);
+  font-size: var(--texto-pequeno);
+}
+
+.sustainability-services__outcome h4::before {
+  content: "✓ ";
+}
+
+.sustainability-services__outcome p {
+  color: var(--gris-texto);
+  font-size: 11px;
+  line-height: 1.5;
+}
+
+.sustainability-commitments {
+  background: var(--gris-claro);
+}
+
+.sustainability-commitments__inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: var(--espacio-9) var(--espacio-2);
+}
+
+.sustainability-commitments__inner > h3 {
+  margin-bottom: var(--espacio-6);
+}
+
+.sustainability-commitments__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: var(--espacio-4);
+}
+
+.sustainability-commitments__card {
+  min-height: 186px;
+  padding: var(--espacio-4);
+  background: var(--blanco);
+  border: 1px solid var(--gris-borde);
+  border-radius: var(--radio-campo);
+  box-shadow: 0 8px 20px rgba(35, 43, 66, 0.04);
+}
+
+.sustainability-commitments__card-heading {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--espacio-2);
+  align-items: center;
+}
+
+.sustainability-commitments__number {
+  flex: 0 0 auto;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.sustainability-commitments__number--blue {
+  color: #31a9e8;
+}
+
+.sustainability-commitments__number--purple {
+  color: #8f72b1;
+}
+
+.sustainability-commitments__number--pink {
+  color: #d82970;
+}
+
+.sustainability-commitments__card h4 {
+  font-family: var(--font-principal);
+  font-size: var(--texto);
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.sustainability-commitments__card p {
+  margin-top: var(--espacio-3);
+  color: var(--gris-texto);
+  font-size: var(--texto-pequeno);
+  line-height: 1.6;
+}
+
+.sustainability-transparency {
+  background: var(--blanco);
+}
+
+.sustainability-transparency__inner {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: var(--espacio-9) var(--espacio-2);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 320px), 1fr));
+  align-items: stretch;
+  gap: var(--espacio-5);
+}
+
+.sustainability-transparency__card {
+  min-height: 220px;
+  padding: var(--espacio-5);
+  display: flex;
+  flex-direction: column;
+  gap: var(--espacio-3);
+  background: var(--blanco);
+  border: 1px solid var(--gris-borde);
+  border-radius: var(--radio-campo);
+  box-shadow: 0 8px 20px rgba(35, 43, 66, 0.04);
+}
+
+.sustainability-transparency__icon {
+  display: inline-block;
+  font-size: 19px;
+}
+
+.sustainability-transparency__icon--files {
+  color: #22bce8;
+}
+
+.sustainability-transparency__icon--law {
+  color: var(--rosa);
+}
+
+.sustainability-transparency__card h4 {
+  font-family: var(--font-principal);
+  font-size: var(--texto);
+  font-weight: 700;
+  line-height: 1.4;
+}
+
+.sustainability-transparency__card p,
+.sustainability-transparency__card li {
+  color: var(--gris-texto);
+  font-size: var(--texto-pequeno);
+  line-height: 1.55;
+}
+
+.sustainability-transparency__card ul {
+  margin: 0;
+  padding-left: var(--espacio-4);
+}
+
+.sustainability-transparency__card--honesty {
+  color: var(--blanco);
+  background: var(--negro);
+  border-color: var(--negro);
+}
+
+.sustainability-transparency__card--honesty h4 {
+  color: var(--blanco);
+}
+
+.sustainability-transparency__card--honesty p {
+  color: #d3d5da;
+}
+
+.sustainability-transparency__card--honesty .sustainability-transparency__highlight {
+  color: var(--azul);
+  font-weight: 700;
+}
+
